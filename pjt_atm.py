@@ -18,7 +18,7 @@ account_info={
           }
 }
 print("=== BANKING SYSTEM ===")
-attempts=3
+attempts=4
 current_user_account=None
 login=True
 menu=True
